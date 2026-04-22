@@ -33,7 +33,7 @@ export default function Hero() {
                     <span>Hi,</span>
 
                     <motion.img
-                        src="/images/profile.jpg"
+                        src="/images/pic.png"
                         alt="profile"
                         initial={{ scale: 0.8, rotate: -10, opacity: 0 }}
                         animate={{ scale: 1, rotate: -6, opacity: 1 }}

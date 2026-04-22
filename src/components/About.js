@@ -64,7 +64,7 @@ export default function About() {
 
                 {/* IMAGE */}
                 <motion.img
-                    src="/images/about.jpg"
+                    src="/images/pic.png"
                     alt="Matt"
                     initial={{ opacity: 0, y: 40, rotate: 6 }}
                     whileInView={{ opacity: 1, y: 0, rotate: 2 }}

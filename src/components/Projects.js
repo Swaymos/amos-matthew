@@ -50,6 +50,7 @@ export default function Projects() {
                                         background: "#eee",
                                     }}
                                 >
+
                                     <motion.img
                                         src={project.image}
                                         alt={project.title}
