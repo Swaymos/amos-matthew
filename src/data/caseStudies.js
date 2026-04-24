@@ -26,7 +26,7 @@ const caseStudies = [
         sections: [
             {
                 type: "hero",
-                image: "/images/hero.jpg",
+                image: "/images/pic.png",
             },
 
             {
@@ -36,7 +36,7 @@ const caseStudies = [
 
             {
                 type: "full-image",
-                image: "/images/cover.jpg",
+                image: "/images/pic.png",
             },
 
             {
@@ -50,12 +50,12 @@ const caseStudies = [
             {
                 type: "image-grid",
                 columns: 3,
-                images: ["/images/1.jpg", "/images/2.jpg", "/images/3.jpg"],
+                images: ["/images/pic.png", "/images/pic.png", "/images/pic.png"],
             },
 
             {
                 type: "split",
-                image: "/images/design.jpg",
+                image: "/images/pic.png",
                 content:
                     "We simplified the layout and focused on clear navigation and usability.",
                 reverse: false,
@@ -68,7 +68,7 @@ const caseStudies = [
 
             {
                 type: "split",
-                image: "/images/wireframe.jpg",
+                image: "/images/pic.png",
                 content:
                     "Wireframes helped validate structure before visual design.",
                 reverse: true,
@@ -76,7 +76,7 @@ const caseStudies = [
 
             {
                 type: "full-image",
-                image: "/images/final.jpg",
+                image: "/images/pic.png",
             },
 
             {
